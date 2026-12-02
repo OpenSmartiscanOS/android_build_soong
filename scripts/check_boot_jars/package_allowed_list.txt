@@ -304,3 +304,10 @@ qcom.fmradio
 ###################################################
 # IFAA Manager used for Alipay and/or WeChat payment
 org\.ifaa\.android\.manager.*
+
+# SmartisanOS port boot jars
+smartisanos.*
+smartisan\.os.*
+com\.smartisanos.*
+android10.*
+java\.smartisanos.*
